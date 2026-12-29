@@ -1,0 +1,9 @@
+# Allow-list: only our own text files can be committed. Aircraft package, models, textures, sounds and simulator files stay out.
+*
+!*/
+!/README.md
+!/.gitignore
+!/tools/*.py
+!/docs/*.md
+!/data/*.json
+!/data/*.csv
