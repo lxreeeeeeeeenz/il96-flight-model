@@ -4,6 +4,7 @@
 !/README.md
 !/.gitignore
 !/tools/*.py
+!/tools/*.js
 !/docs/*.md
 !/data/*.json
 !/data/*.csv

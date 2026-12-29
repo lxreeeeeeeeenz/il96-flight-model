@@ -21,4 +21,9 @@ Status: **calculated only. Nothing here has been flight-tested in the simulator 
 ## Open
 - No flight manual found: real V1/VR/V2, VMO, MMO and flap retraction speeds are unknown.
 - Cruise drag and fuel flow need an in-sim measurement before changing.
-- The FMC has donor-aircraft speeds in its own code.
+- Minimum control speeds are unknown: the FMC script uses low placeholders (V1 100 kt, VR and V2 105 kt).
+
+## FMC
+The 747-8 FMC keeps its speeds in its own code. `tools/il96_fmc.js` loads first and replaces those numbers when the aircraft is an IL-96; `tools/make_fmc_data.py` fills in the values. Tested outside the simulator against the FMC code, not yet in flight.
+
+Flap angles must stay at the 747 values, because the FMC works out the lever position from them. The lift and drag scalars carry the IL-96 settings instead.
